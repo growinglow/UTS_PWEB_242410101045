@@ -4,16 +4,16 @@ Aplikasi web untuk mencatat dan mereview buku-buku yang sudah dibaca.
 
 ## Screenshot
 ### 1. Halaman Login
-![Login](img/login.png)
+![Login](public/img/login.png)
 
 ### 2. Halaman Dashboard
-![Dashboard](img/dashboard.png)
+![Dashboard](public/img/dashboard.png)
 
 ### 3. Halaman Koleksi Buku
-![Koleksi](img/review.png)
+![Koleksi](public/img/review.png)
 
 ### 4. Halaman Profil
-![Profil](img/profile.png)
+![Profil](public/img/profil.png)
 
 ## Tools
 - Laravel 13
